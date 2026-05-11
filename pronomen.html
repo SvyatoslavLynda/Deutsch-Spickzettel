@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pronomen | Deutsch Spickzettel</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,300,0,0" />
+    <style>
+        :root {
+            --m: #2196F3; --f: #E91E63; --n: #4CAF50; --p: #FFC107;
+            --nom: #2196F3; --akk: #f44336; --dat: #4CAF50; --gen: #9C27B0;
+            --bg: #000; --card: #0a0a0a; --border: #222;
+        }
+        body {
+            background-color: var(--bg); color: #eee;
+            font-family: 'Inter', -apple-system, sans-serif; margin: 0; line-height: 1.5;
+        }
+        .container { max-width: 1100px; margin: 0 auto; padding: 40px 20px; }
+
+        .nav-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+        a.back { color: #666; text-decoration: none; font-size: 0.8rem; letter-spacing: 2px; display: flex; align-items: center; gap: 5px; }
+        a.back:hover { color: #fff; }
+
+        h1 { font-size: 3.5rem; font-weight: 200; margin: 10px 0 5px; letter-spacing: -2px; }
+        .version { color: #444; font-size: 0.8rem; margin-bottom: 50px; font-family: monospace; display: flex; align-items: center; gap: 8px; }
+
+        /* GENDER INDICATORS */
+        .gender-nav { display: flex; gap: 30px; margin-bottom: 30px; border-bottom: 1px solid var(--border); padding-bottom: 15px; }
+        .g-item { display: flex; align-items: center; gap: 8px; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 1px; }
+
+        /* TABLES */
+        .table-wrapper { margin-bottom: 60px; border: 1px solid var(--border); border-radius: 4px; overflow-x: auto; }
+        table { width: 100%; border-collapse: collapse; background: var(--card); min-width: 600px; }
+        th, td { padding: 18px; text-align: center; border: 1px solid var(--border); }
+        th { color: #555; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 2px; background: #050505; }
+
+        .m { color: var(--m); } .f { color: var(--f); } .n { color: var(--n); } .p { color: var(--p); }
+        .nom { color: var(--nom); } .akk { color: var(--akk); } .dat { color: var(--dat); }
+
+        /* SECTIONS */
+        .section-header {
+            display: flex; align-items: center; gap: 15px; border-bottom: 1px solid #111; padding-bottom: 10px; margin-bottom: 25px; margin-top: 50px;
+        }
+        .section-header h2 { font-size: 2rem; margin: 0; font-weight: 300; }
+        .icon-box { padding: 8px; border-radius: 4px; background: #111; display: flex; align-items: center; justify-content: center; }
+
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+        .box { background: var(--card); border: 1px solid var(--border); padding: 25px; position: relative; }
+        .box h4 { margin: 0 0 15px 0; font-size: 0.7rem; text-transform: uppercase; color: #444; border-bottom: 1px solid #111; padding-bottom: 8px; display: flex; align-items: center; gap: 8px; }
+
+        .line { margin-bottom: 12px; display: block; font-size: 1rem; }
+        .line b { color: #fff; font-weight: 600; }
+
+        /* INFO CARD */
+        .info-card { background: #050505; border: 1px solid #333; padding: 30px; margin-top: 40px; border-radius: 4px; }
+        .info-card h3 { margin: 0 0 20px 0; font-size: 1.2rem; color: #fff; display: flex; align-items: center; gap: 10px; font-weight: 400; }
+        .sie-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 30px; }
+        .sie-item { font-size: 0.95rem; border-left: 2px solid #222; padding-left: 20px; }
+        .sie-item b { display: block; margin-bottom: 5px; font-size: 1.1rem; }
+
+        .merktipp {
+            background: #fff; color: #000; padding: 20px; text-align: center; font-weight: 900;
+            text-transform: uppercase; letter-spacing: 3px; margin-top: 60px; display: flex; align-items: center; justify-content: center; gap: 15px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="nav-header">
+        <a href="index.html" class="back"><span class="material-symbols-rounded">arrow_back</span> INDEX</a>
+    </div>
+
+    <h1>PRONOMEN</h1>
+    <div class="version"><span class="material-symbols-rounded" style="font-size: 1rem;">person_search</span> VERSION 0.0.1 // PERSONAL & POSSESSIV</div>
+
+    <div class="gender-nav">
+        <div class="g-item m"><span class="material-symbols-rounded">man</span> Maskulin</div>
+        <div class="g-item f"><span class="material-symbols-rounded">woman</span> Feminin</div>
+        <div class="g-item n"><span class="material-symbols-rounded">child_care</span> Neutral</div>
+        <div class="g-item p"><span class="material-symbols-rounded">group</span> Plural</div>
+    </div>
+
+    <section>
+        <div class="section-header">
+            <div class="icon-box nom"><span class="material-symbols-rounded" style="color:var(--nom)">account_circle</span></div>
+            <h2>Personalpronomen</h2>
+        </div>
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Person</th>
+                        <th class="nom">Nominativ</th>
+                        <th class="akk">Akkusativ</th>
+                        <th class="dat">Dativ</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>1. Sg. (ich)</td><td>ich</td><td>mich</td><td>mir</td></tr>
+                    <tr><td>2. Sg. (du)</td><td>du</td><td>dich</td><td>dir</td></tr>
+                    <tr style="background: #080808;"><td>3. Sg. <span class="m">m</span></td><td class="m">er</td><td class="m">ihn</td><td class="m">ihm</td></tr>
+                    <tr style="background: #080808;"><td>3. Sg. <span class="f">f</span></td><td class="f">sie</td><td class="f">sie</td><td class="f">ihr</td></tr>
+                    <tr style="background: #080808;"><td>3. Sg. <span class="n">n</span></td><td class="n">es</td><td class="n">es</td><td class="n">ihm</td></tr>
+                    <tr><td>1. Pl. (wir)</td><td>wir</td><td>uns</td><td>uns</td></tr>
+                    <tr><td>2. Pl. (ihr)</td><td>ihr</td><td>euch</td><td>euch</td></tr>
+                    <tr><td>3. Pl. (sie)</td><td class="p">sie</td><td class="p">sie</td><td class="p">ihnen</td></tr>
+                    <tr><td>Höflich</td><td><b>Sie</b></td><td><b>Sie</b></td><td><b>Ihnen</b></td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section>
+        <div class="section-header">
+            <div class="icon-box gen"><span class="material-symbols-rounded" style="color:var(--gen)">style</span></div>
+            <h2>Possessivpronomen (Mein / Dein)</h2>
+        </div>
+        <div class="grid">
+            <div class="box">
+                <h4><span class="material-symbols-rounded">person</span> Singular</h4>
+                <span class="line">ich &rarr; <b>mein</b></span>
+                <span class="line">du &rarr; <b>dein</b></span>
+                <span class="line">er / es &rarr; <b>sein</b></span>
+                <span class="line">sie &rarr; <b>ihr</b></span>
+            </div>
+            <div class="box">
+                <h4><span class="material-symbols-rounded">groups</span> Plural</h4>
+                <span class="line">wir &rarr; <b>unser</b></span>
+                <span class="line">ihr &rarr; <b>euer</b></span>
+                <span class="line">sie &rarr; <b>ihr</b></span>
+                <span class="line">Sie &rarr; <b>Ihr</b></span>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="section-header">
+            <div class="icon-box akk"><span class="material-symbols-rounded" style="color:var(--akk)">Forum</span></div>
+            <h2>Beispiele im Satz</h2>
+        </div>
+        <div class="grid">
+            <div class="box" style="border-top: 2px solid var(--akk)">
+                <h4 class="akk">Akkusativ-Objekt</h4>
+                <span class="line">Ich liebe <b>dich</b>.</span>
+                <span class="line">Sieht er <b>mich</b>?</span>
+                <span class="line">Wir rufen <b>euch</b> an.</span>
+                <span class="line">Hast du <b>ihn</b> gesehen?</span>
+            </div>
+            <div class="box" style="border-top: 2px solid var(--dat)">
+                <h4 class="dat">Dativ-Objekt</h4>
+                <span class="line">Wie geht es <b>dir</b>?</span>
+                <span class="line">Ich helfe <b>ihm</b> gerne.</span>
+                <span class="line">Glaubst du <b>mir</b>?</span>
+                <span class="line">Wir danken <b>Ihnen</b>.</span>
+            </div>
+        </div>
+
+        <div class="info-card">
+            <h3><span class="material-symbols-rounded">error_outline</span> Wichtig: sie / sie / Sie</h3>
+            <div class="sie-grid">
+                <div class="sie-item">
+                    <b class="f">sie (Singular)</b>
+                    "Das ist meine Freundin. <b>Sie</b> kommt heute."
+                </div>
+                <div class="sie-item">
+                    <b class="p">sie (Plural)</b>
+                    "Das sind meine Freunde. <b>Sie</b> kommen heute."
+                </div>
+                <div class="sie-item">
+                    <b style="color:#fff">Sie (Höflich)</b>
+                    "Herr Müller, kommen <b>Sie</b> heute?"
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="merktipp">
+        <span class="material-symbols-rounded">psychology</span>
+        Dativ = Wem? | Akkusativ = Wen / Was?
+        <span class="material-symbols-rounded">psychology</span>
+    </div>
+</div>
+
+</body>
+</html>
