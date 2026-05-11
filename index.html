@@ -1,0 +1,207 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Deutsch-Spickzettel</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #ffffff;
+      color: #111111;
+      line-height: 1.6;
+    }
+
+    header {
+      border-bottom: 1px solid #e5e5e5;
+      padding: 20px;
+      position: sticky;
+      top: 0;
+      background: white;
+      z-index: 100;
+    }
+
+    .header-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    h1 {
+      font-size: 28px;
+      font-weight: bold;
+    }
+
+    nav {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: black;
+      border: 1px solid black;
+      padding: 8px 14px;
+      border-radius: 8px;
+      transition: 0.2s;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      background: black;
+      color: white;
+    }
+
+    .hero {
+      max-width: 1100px;
+      margin: 80px auto;
+      padding: 0 20px;
+    }
+
+    .hero h2 {
+      font-size: 42px;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      max-width: 700px;
+      color: #555;
+      font-size: 18px;
+    }
+
+    .cards {
+      max-width: 1100px;
+      margin: 60px auto;
+      padding: 0 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      border: 1px solid #e5e5e5;
+      border-radius: 16px;
+      padding: 24px;
+      transition: 0.2s;
+    }
+
+    .card:hover {
+      border-color: black;
+    }
+
+    .card h3 {
+      margin-bottom: 12px;
+      font-size: 22px;
+    }
+
+    .card p {
+      color: #666;
+      margin-bottom: 20px;
+    }
+
+    .card a {
+      text-decoration: none;
+      color: white;
+      background: black;
+      padding: 10px 14px;
+      border-radius: 8px;
+      display: inline-block;
+      font-size: 14px;
+    }
+
+    footer {
+      margin-top: 80px;
+      padding: 30px 20px;
+      border-top: 1px solid #e5e5e5;
+      text-align: center;
+      color: #777;
+      font-size: 14px;
+    }
+
+    @media (max-width: 700px) {
+      .hero h2 {
+        font-size: 32px;
+      }
+
+      nav {
+        width: 100%;
+      }
+
+      nav a {
+        flex: 1;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <h1>Deutsch-Spickzettel</h1>
+
+      <nav>
+        <a href="artikel.html">Artikel</a>
+        <a href="#">Fälle</a>
+        <a href="#">Pronomen</a>
+        <a href="#">Präpositionen</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h2>Einfach Deutsch lernen.</h2>
+
+    <p>
+      Moderne und minimalistische Spickzettel für deutsche Grammatik.
+      Schnell, übersichtlich und perfekt für Handy und Desktop.
+    </p>
+  </section>
+
+  <section class="cards">
+
+    <div class="card">
+      <h3>Artikel</h3>
+      <p>der / die / das + Deklinationen</p>
+      <a href="artikel.html">Öffnen</a>
+    </div>
+
+    <div class="card">
+      <h3>Fälle</h3>
+      <p>Nominativ, Akkusativ, Dativ, Genitiv</p>
+      <a href="#">Bald verfügbar</a>
+    </div>
+
+    <div class="card">
+      <h3>Pronomen</h3>
+      <p>ich, du, er, sie, es ...</p>
+      <a href="#">Bald verfügbar</a>
+    </div>
+
+    <div class="card">
+      <h3>Präpositionen</h3>
+      <p>mit, für, ohne, bei ...</p>
+      <a href="#">Bald verfügbar</a>
+    </div>
+
+  </section>
+
+  <footer>
+    Deutsch-Spickzettel © 2026
+  </footer>
+
+</body>
+</html>
